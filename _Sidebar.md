@@ -7,7 +7,7 @@
 - [인프라 - Docker 도입](https://github.com/Donation-Project/backend/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC---Docker#docker-%EB%8F%84%EC%9E%85%EA%B3%BC%EC%A0%95)
 
 ## 성능 개선
-- [게시물 리스트 조회 부하 테스트에서 데드락 발생](https://github.com/Donation-Project/backend/wiki/%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C%EC%8B%9C-%EB%8D%B0%EB%93%9C%EB%9D%BD-%EB%B0%9C%EC%83%9D)
+- [게시물 리스트 조회 부하 테스트](https://github.com/Donation-Project/backend/wiki/%EA%B2%8C%EC%8B%9C%EB%AC%BC-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C%EC%8B%9C-%EB%8D%B0%EB%93%9C%EB%9D%BD-%EB%B0%9C%EC%83%9D)
 
 ## 스프린트 기록
 - [스프린트 1]()
