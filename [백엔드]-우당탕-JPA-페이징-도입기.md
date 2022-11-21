@@ -1,9 +1,9 @@
 ### Page 에서 Slice 근데 다시 Page로.. 
 - 프로젝트의 Page 도입기를 설명하기에 앞서 먼저 JPA 환경에서의 페이징 기법들을 소개하겠습니다.
 #### Pagable Interface
-- 스프링은 `Pagable`을 활용한 `Pagination`을 지원하고 있습니다.
-  - `URL`에서 @RequestParam `page=3&size=10&sort=id,DESC`을 통해 편리하게 `Page`에 해당하는 정보를 입력받을 수 있습니다.
-  - `Spring Data Jpa Named Query`는 Pagable을 지원하기 때문에 손쉽게 `Pagination`을 구현할 수 있습니다.
+- 스프링은 Pagable을 활용한 Pagination을 지원하고 있습니다.
+  - URL에서 @RequestParam `page=3&size=10&sort=id,DESC`을 통해 편리하게 Page에 해당하는 정보를 입력받을 수 있습니다.
+  - Spring Data Jpa Named Query는 Pagable을 지원하기 때문에 손쉽게 Pagination을 구현할 수 있습니다.
 - **장점**
   - 스프링에서 공식 지원하는 기능이기에 안정성을 보장하며, Named Query를 통한 빠른 페이징을 구현할 수 있다.
 - **단점**
